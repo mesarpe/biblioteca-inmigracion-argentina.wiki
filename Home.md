@@ -8,3 +8,4 @@ Oklahoma
 Fugl, Memorias
 Sábato, Agrarian Capitalism
 Halperin, proyecto y construcción de una nación.
+Seymour. Pioneering in the pampas.
